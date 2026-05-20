@@ -4,14 +4,25 @@
   --color-background: #000000;
   --color-foreground: #ffffff;
   --color-muted: #888888;
-  --color-accent: #ffffff; /* We'll use a white/silver minimal accent */
-  --color-accent-glow: rgba(255, 255, 255, 0.1);
+  --color-accent: #d4af37; /* Warm Gold */
+  --color-accent-dark: #b5952f;
+  --color-accent-red: #8b0000; /* Deep Red */
+  --color-accent-orange: #ff4500; /* Smoky Orange */
+  --color-accent-glow: rgba(212, 175, 55, 0.1);
   --color-border: rgba(255, 255, 255, 0.1);
 
   --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 
   --animation-float: float 6s ease-in-out infinite;
   --animation-pulse-glow: pulse-glow 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animation-drift: drift 20s linear infinite;
+}
+
+@keyframes drift {
+  0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { transform: translateY(-100vh) rotate(360deg); opacity: 0; }
 }
 
 @keyframes float {
@@ -60,6 +71,9 @@
   }
   .text-gradient {
     @apply bg-clip-text text-transparent bg-gradient-to-b from-white to-white/50;
+  }
+  .text-gradient-gold {
+    @apply bg-clip-text text-transparent bg-gradient-to-b from-[#d4af37] to-[#b5952f];
   }
   .text-gradient-subtle {
     @apply bg-clip-text text-transparent bg-gradient-to-r from-white/70 to-white/40;
