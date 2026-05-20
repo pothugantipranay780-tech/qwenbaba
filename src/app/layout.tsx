@@ -7,8 +7,8 @@ import { Footer } from "@/components/Footer";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Aura | The Future of Design",
-  description: "A premium cinematic experience.",
+  title: "Hardilka Mandi & Family Restaurant | Premium Arabian Dining",
+  description: "Experience the royal taste of authentic Mandi. Premium Arabian dining in Secunderabad.",
 };
 
 export default function RootLayout({

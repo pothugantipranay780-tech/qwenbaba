@@ -26,17 +26,18 @@ export function Navbar() {
       )}
     >
       <div className="container mx-auto px-6 flex items-center justify-between">
-        <Link href="/" className="text-xl font-medium tracking-tight">
-          Aura.
+        <Link href="/" className="text-xl font-medium tracking-tight text-gradient-gold">
+          Hardilka Mandi
         </Link>
         <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-white/70">
-          <Link href="#features" className="hover:text-white transition-colors">Features</Link>
-          <Link href="#showcase" className="hover:text-white transition-colors">Showcase</Link>
-          <Link href="#statistics" className="hover:text-white transition-colors">Statistics</Link>
-          <Link href="#pricing" className="hover:text-white transition-colors">Pricing</Link>
+          <Link href="#about" className="hover:text-[#d4af37] transition-colors">Our Story</Link>
+          <Link href="#signature-dishes" className="hover:text-[#d4af37] transition-colors">Signatures</Link>
+          <Link href="#menu" className="hover:text-[#d4af37] transition-colors">Menu</Link>
+          <Link href="#gallery" className="hover:text-[#d4af37] transition-colors">Gallery</Link>
+          <Link href="#reviews" className="hover:text-[#d4af37] transition-colors">Reviews</Link>
         </nav>
-        <button className="px-5 py-2 rounded-full bg-white text-black text-sm font-medium hover:scale-105 transition-transform active:scale-95">
-          Get Started
+        <button className="px-5 py-2 rounded-full bg-[#d4af37] text-black text-sm font-medium hover:bg-[#b5952f] hover:scale-105 transition-all active:scale-95">
+          Order Now
         </button>
       </div>
     </motion.header>

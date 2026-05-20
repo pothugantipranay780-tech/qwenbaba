@@ -1,19 +1,23 @@
 import { Hero } from "@/components/Hero";
-import { Features } from "@/components/Features";
-import { Showcase } from "@/components/Showcase";
-import { Statistics } from "@/components/Statistics";
+import { About } from "@/components/About";
+import { SignatureDishes } from "@/components/SignatureDishes";
+import { MenuExperience } from "@/components/MenuExperience";
+import { Gallery } from "@/components/Gallery";
 import { Testimonials } from "@/components/Testimonials";
-import { Pricing } from "@/components/Pricing";
+import { LocationContact } from "@/components/LocationContact";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 export default function Home() {
   return (
     <>
       <Hero />
-      <Features />
-      <Showcase />
-      <Statistics />
+      <About />
+      <SignatureDishes />
+      <MenuExperience />
+      <Gallery />
       <Testimonials />
-      <Pricing />
+      <LocationContact />
+      <WhatsAppButton />
     </>
   );
 }
